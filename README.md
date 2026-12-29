@@ -3,7 +3,8 @@
 My name is Stuart, and I'm a Cyber Security Professional based in the UK. 
 
 - 🔭 I’m currently working on ...
-- 🌱 I’m currently learning Mandarin <img width="960" height="640" alt="image" src="https://github.com/user-attachments/assets/c6d12dd5-ac10-4ccf-8fed-2c25ed4b1745" />
+- 🌱 I’m currently learning Mandarin <img width="960" height="960" alt="image" src="https://github.com/user-attachments/assets/56b3f0a9-946d-4ef8-9761-ca441ee916c4" />
+
 
 
 - 👯 I’m looking to collaborate on ...
